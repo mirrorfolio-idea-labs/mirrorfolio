@@ -273,7 +273,7 @@ const social = "Post-discharge recovery monitoring for people over 65. No camera
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: "https://mirrorfolio.com/hello" },
+  alternates: { canonical: "/hello" },
   robots: { index: false, follow: false },
   openGraph: { type: "website", title, description: social },
   twitter: { card: "summary", title, description: social },
